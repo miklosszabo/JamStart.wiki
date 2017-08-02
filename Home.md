@@ -38,9 +38,11 @@ By making a profile and interacting with other musicians through messaging and n
 
 #### Screens
 * Login Screen - this screen is used to sign in / sign up a user 
-* Profile Screen - BE SPECIFIC / DETAILED
-* News Feed Screen - BE SPECIFIC / DETAILED
-// MORE SCREENS? 
+* Profile Screen - this screen will display your profile. The profile is used to display your musical interests and prowess. The profile will include, picture, brief description, videos of your playing and playlist.
+* News Feed Screen - News feed screen will display your #followers and music related news to keep you updated on the music world. 
+* Messaging Screen - This will allow you to message people. Screen will include profiles of people you messaged and will display the text of the last message you sent them. They will be a search bar to look for people you have messaged.
+* Matching Button - Will include a button that will match your profile to people with similar interests.
+* Search Results - 
 
 #### External services
 Spotify, Apple Music, API that will match profiles with other profiles
