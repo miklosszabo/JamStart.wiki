@@ -20,7 +20,7 @@
 ### App Design
 
 #### Objective
-To give musicians a platform to find other like minded musicans to play with
+To give musicians a platform to find other like minded musicians to play with
 
 #### Audience
 Musicians 18+ years // BE MORE SPECIFIC 
@@ -39,10 +39,9 @@ By making a profile and interacting with other musicians through messaging and n
 #### Screens
 * Login Screen - this screen is used to sign in / sign up a user 
 * Profile Screen - this screen will display your profile. The profile is used to display your musical interests and prowess. The profile will include, picture, brief description, videos of your playing and playlist.
-* News Feed Screen - News feed screen will display your #followers and music related news to keep you updated on the music world. 
+* Directory Feed Screen - Based on keywords that describe you (instrumentist you're looking for, genre, etc), a directory feed will provide with other musicans and from there you can message them.
 * Messaging Screen - This will allow you to message people. Screen will include profiles of people you messaged and will display the text of the last message you sent them. They will be a search bar to look for people you have messaged.
-* Matching Button - Will include a button that will match your profile to people with similar interests.
-* Search Results - 
+* Search Results - Will include a search bar where you can input keywords that will find people. There will be an advanced search bar where you can specialize the search.
 
 #### External services
 Spotify, Apple Music, API that will match profiles with other profiles
@@ -52,14 +51,15 @@ Spotify, Apple Music, API that will match profiles with other profiles
 //TABLE VIEW CELLS, HEADERS, ETC.
 
 * View Controllers
-    * Create User - BE SPECIFIC / DETAILED
-    * Login - BE SPECIFIC / DETAILED
-    * Profile  - BE SPECIFIC / DETAILED
-    * News Feed - BE SPECIFIC / DETAILED
-    * Home View - BE SPECIFIC / DETAILED
+    * Create Account - 
+    * Login - Will include Logo with picture. A text field where you can input username and password for current users. Will include options to create an account with FB, Gmail, and email.
+    * Profile  - Image View for your picture. Text field for description and videos, Spotify and Apple Music playlist.
+    * Directory Feed - Text Field for pictures. Table Views for comments. 
+    * Messaging - Text field for search bar and image views for profile pictures
+    * Search Results - Text field for search bar and image views for profile pictures
 
 * Models
-  * User - BE SPECIFIC / DETAILED 
+  * User - 
 
 * Other Classes
 
@@ -75,19 +75,42 @@ Firebase for authentication
 [The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
 #### Week 1
-_Making a useable build_
-* MONDAY: Set up app architecture / folders (1 HOUR) ETC ...
+_Making a useable build
+* WEDNESDAY: 
+Finish App Design Document and Implement a FireBase - 2 hours.
+* THURSDAY: Finish Basic Login Screen - 2 hours.
+Finish Create Account Screen - 5 hours.
+- include logging in with FB and Gmail 
+* FRIDAY: 
+-Finish profile set up - 5 hours.
+-User testing - 1 hour
+#### Week 2
+* MONDAY:
+- work on implementing tab bar - 1 hours
+-Finish Directory Feed - 5 hours
+-include the tag feature(instrumentalist your looking for and genre) very important feature
+* TUESDAY: 
+- Finish profile screen - 5 hours
+* WEDNESDAY: 
+- TBA
+* THURSDAY: 
+- TBA
+* FRIDAY:
+User testing - 1 hour
+Rescope - 5 hours (what features need improvement, take away, add)
+
+
+#### Week 3
+* MONDAY: 
 * TUESDAY: 
 * WEDNESDAY:
 * THURSDAY: 
-* FRIDAY: 
-
-#### Week 2
-Adding the matching feature
-
-#### Week 3
-Polish
+* FRIDAY:
 
 #### Week 4
-Launching to the App Store
+* MONDAY: 
+* TUESDAY: 
+* WEDNESDAY:
+* THURSDAY: 
+* FRIDAY:
 
